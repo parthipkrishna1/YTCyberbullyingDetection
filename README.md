@@ -144,8 +144,8 @@ YOUTUBE_API_KEY=your_api_key_here
 Clone the repository:
 
 ```bash
-git clone https://github.com/parthipkrishna1/YOUR_REPO_NAME.git
-cd YOUR_REPO_NAME
+git clone https://github.com/parthipkrishna1/YTCyberbullyingDetection.git
+cd YTCyberbullyingDetection
 ```
 
 Create a virtual environment:
